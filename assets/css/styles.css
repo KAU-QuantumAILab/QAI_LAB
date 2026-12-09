@@ -301,3 +301,19 @@ h2 { margin: 0 0 18px; font-size: 27px; }
   .member-profile { margin-inline: auto; }
   .member-groups { grid-template-columns: 1fr; }
 }
+
+.alumni-list {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.alumni-list > li {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 16px;
+}
+.alumni-name { font-weight: 700; }
+.alumni-destination { overflow-wrap: anywhere; }
