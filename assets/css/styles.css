@@ -317,3 +317,13 @@ h2 { margin: 0 0 18px; font-size: 27px; }
 }
 .alumni-name { font-weight: 700; }
 .alumni-destination { overflow-wrap: anywhere; }
+
+.affiliation-logo {
+  display: inline-block;
+  width: auto;
+  height: 22px;
+  max-width: 110px;
+  margin-inline-start: 6px;
+  object-fit: contain;
+  vertical-align: middle;
+}
